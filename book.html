@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<title>Book Your Session | DAN-X FITNESS</title>
+
+<link rel="stylesheet" href="book.css">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="image/logo.png">
+        <h3>DAN-X<span>FITNESS</span></h3>
+    </div>
+
+    <nav id="main-nav">
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <div class="nav-hidden">
+                <li><a href="book.html" class="active">Book</a></li>
+                <li><a href="login.html">Login</a></li>
+                </div>
+            </ul>
+        </nav>
+        <i class="fa-solid fa-bars menu-icon" id="menu-toggle"></i>
+
+    <div class="header-right">
+            <a href="book.html"><button class="active">Book</button></a>
+            <a href="login.html"><button>Login</button></a>
+        </div>
+</header>
+
+
+<section class="book-hero">
+    <div data-aos="fade-down" data-aos-duration="1000">
+    <div class="book-hero-content">
+        <div class="hero-badge">LAGOS, NIGERIA • EST. 2021</div>
+        <h1>Let's Get You Started.<br>Book Your Session Today.</h1>
+        <p>Choose a free consultation, select a membership plan, or book a specific service. Our team will confirm everything within 24 hours.</p>
+        
+        <div class="book-hero-actions">
+            <a href="#consultation" class="btn-primary">Book Free Consultation</a>
+            <a href="#membership" class="btn-outline">View Membership Plans</a>
+        </div>
+    </div>
+    </div>
+</section>
+
+
+<section class="how">
+    <div data-aos="fade-left" data-aos-duration="1000">
+    <div class="how-header">
+        <p class="how-eyebrow">Simple Process</p>
+        <h2>How Booking Works</h2>
+        <p class="how-sub">Four easy steps from your first click to your first session on the floor.</p>
+    </div>
+
+    <div class="how-steps">
+        <div class="how-line"></div>
+
+        <div class="how-step">
+            <div class="how-num">01</div>
+            <h4>Submit Request</h4>
+            <p>Fill the form with your preferred date, time and goals</p>
+        </div>
+
+        <div class="how-step">
+            <div class="how-num">02</div>
+            <h4>Quick Confirmation</h4>
+            <p>We review and confirm your booking within 24 hours</p>
+        </div>
+
+        <div class="how-step">
+            <div class="how-num">03</div>
+            <h4>Meet Your Coach</h4>
+            <p>Arrive for your free consultation or first session</p>
+        </div>
+
+        <div class="how-step">
+            <div class="how-num">04</div>
+            <h4>Start Training</h4>
+            <p>Get your personalized plan and begin your transformation</p>
+        </div>
+    </div>
+    </div>
+</section>
+
+
+<section id="membership" class="membership-section">
+    <div class="membership-header">
+        <p class="membership-eyebrow">Choose Your Commitment</p>
+        <h2>Membership Plans</h2>
+        <p class="membership-sub">Flexible options designed for every goal and lifestyle. All plans include full gym access.</p>
+    </div>
+
+    <div class="book-body">
+      
+        <div class="book-card">
+            <div class="book-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h2>Basic</h2>
+            <h3>₦30,000 <span style="font-size:13px; color:rgba(255,255,255,0.5);">/month</span></h3>
+            <div class="book-line"></div>
+            <div class="options">
+                <p><i class="fa-solid fa-check"></i> Full gym access</p>
+                <p><i class="fa-solid fa-check"></i> Cardio & weight training</p>
+                <p><i class="fa-solid fa-check"></i> Locker room access</p>
+                <p><i class="fa-solid fa-check"></i> Fitness assessment</p>
+                <p><i class="fa-solid fa-check"></i> All-day entry</p>
+            </div>
+            <a onclick="selectPlan('Basic Membership')">Choose Basic Plan</a>
+        </div>
+
+        <div class="book-card featured">
+            <span class="book-badge">Most Popular</span>
+            <div class="book-icon"><i class="fa-solid fa-crown"></i></div>
+            <h2>Elite</h2>
+            <h3>₦50,000 <span style="font-size:13px; color:rgba(255,255,255,0.5);">/month</span></h3>
+            <div class="book-line"></div>
+            <div class="options">
+                <p><i class="fa-solid fa-check"></i> Everything in Basic</p>
+                <p><i class="fa-solid fa-check"></i> Personalised workout plan</p>
+                <p><i class="fa-solid fa-check"></i> Unlimited group classes</p>
+                <p><i class="fa-solid fa-check"></i> Nutrition guidance</p>
+                <p><i class="fa-solid fa-check"></i> Monthly progress check-ins</p>
+            </div>
+            <a onclick="selectPlan('Elite Membership')">Choose Elite Plan</a>
+        </div>
+
+        <div class="book-card">
+            <div class="book-icon"><i class="fa-solid fa-gem"></i></div>
+            <h2>Premium</h2>
+            <h3>₦70,000 <span style="font-size:13px; color:rgba(255,255,255,0.5);">/month</span></h3>
+            <div class="book-line"></div>
+            <div class="options">
+                <p><i class="fa-solid fa-check"></i> Everything in Elite</p>
+                <p><i class="fa-solid fa-check"></i> 4× Personal training sessions</p>
+                <p><i class="fa-solid fa-check"></i> Custom meal plan</p>
+                <p><i class="fa-solid fa-check"></i> 2 guest passes per month</p>
+                <p><i class="fa-solid fa-check"></i> Priority coach support</p>
+            </div>
+            <a onclick="selectPlan('Premium Membership')">Choose Premium Plan</a>
+        </div>
+    </div>
+</section>
+
+
+<section class="services-section">
+    <div class="services-header">
+        <p class="services-eyebrow">Or Book a Specific Service</p>
+        <h2>Popular Services</h2>
+        <p class="services-sub">Need something more targeted? Book individual sessions or programs below.</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="service-mini-card" onclick="selectService('Strength & Conditioning')">
+            <div class="service-icon"><i class="fa-solid fa-dumbbell"></i></div>
+            <h4>Strength & Conditioning</h4>
+            <p>Progressive overload programs for power, muscle and athletic performance.</p>
+            <span class="book-link">Book this service <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="service-mini-card" onclick="selectService('Personal Training')">
+            <div class="service-icon"><i class="fa-solid fa-person-running"></i></div>
+            <h4>Personal Training</h4>
+            <p>1-on-1 coaching tailored to your exact goals with full accountability.</p>
+            <span class="book-link">Book this service <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="service-mini-card" onclick="selectService('HIIT & Cardio')">
+            <div class="service-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+            <h4>HIIT & Cardio</h4>
+            <p>High-intensity circuits designed for maximum fat burn and conditioning.</p>
+            <span class="book-link">Book this service <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="service-mini-card" onclick="selectService('Nutrition Coaching')">
+            <div class="service-icon"><i class="fa-solid fa-apple-whole"></i></div>
+            <h4>Nutrition Coaching</h4>
+            <p>Custom meal plans and macro guidance aligned with your training.</p>
+            <span class="book-link">Book this service <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="service-mini-card" onclick="selectService('Group Fitness Classes')">
+            <div class="service-icon"><i class="fa-solid fa-people-group"></i></div>
+            <h4>Group Fitness Classes</h4>
+            <p>High-energy classes that build community, motivation and results.</p>
+            <span class="book-link">Book this service <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="service-mini-card" onclick="selectService('Yoga & Flexibility')">
+            <div class="service-icon"><i class="fa-solid fa-spa"></i></div>
+            <h4>Yoga & Flexibility</h4>
+            <p>Improve mobility, recover faster and reduce injury risk.</p>
+            <span class="book-link">Book this service <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+    </div>
+</section>
+
+
+<section id="consultation" class="consultation-section">
+    <div data-aos="fade-down" data-aos-duration="1000">
+    <div class="consultation-card">
+        <div class="consultation-header">
+            <h2>Book Your Free Consultation</h2>
+            <p>Tell us what you're looking for and we'll get back to you within 24 hours to lock in your spot.</p>
+        </div>
+
+        <form class="consultation-form" id="bookingForm" novalidate>
+            <div class="form-row">
+                <div class="form-field">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" placeholder="John Doe" required>
+                </div>
+                <div class="form-field">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+234 801 234 5678" required>
+                </div>
+                <div class="form-field">
+                    <label>Preferred Date</label>
+                    <input type="date" id="preferredDate" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label>What are you booking?</label>
+                    <select id="bookingType" required>
+                        <option value="">Select option...</option>
+                        <option value="Free Consultation">Free Consultation (General)</option>
+                        <option value="Basic Membership">Basic Membership (₦30,000/mo)</option>
+                        <option value="Elite Membership">Elite Membership (₦50,000/mo)</option>
+                        <option value="Premium Membership">Premium Membership (₦70,000/mo)</option>
+                        <option value="Strength & Conditioning">Strength & Conditioning</option>
+                        <option value="Personal Training">Personal Training (1-on-1)</option>
+                        <option value="HIIT & Cardio">HIIT & Cardio Sessions</option>
+                        <option value="Nutrition Coaching">Nutrition Coaching</option>
+                        <option value="Group Fitness Classes">Group Fitness Classes</option>
+                        <option value="Yoga & Flexibility">Yoga & Flexibility</option>
+                        <option value="Other">Other / Custom Request</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label>Preferred Time</label>
+                    <select id="preferredTime" required>
+                        <option value="">Select time...</option>
+                        <option value="06:00 - 08:00">06:00 - 08:00 (Early Morning)</option>
+                        <option value="08:00 - 10:00">08:00 - 10:00</option>
+                        <option value="10:00 - 12:00">10:00 - 12:00</option>
+                        <option value="12:00 - 14:00">12:00 - 14:00</option>
+                        <option value="14:00 - 16:00">14:00 - 16:00</option>
+                        <option value="16:00 - 18:00">16:00 - 18:00</option>
+                        <option value="18:00 - 20:00">18:00 - 20:00 (Evening)</option>
+                        <option value="20:00 - 22:00">20:00 - 22:00</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-field form-field-full">
+                <label>Tell us about your goals or any questions</label>
+                <textarea id="message" rows="4" placeholder="I'm looking to build strength, lose fat, and improve my overall fitness. I have some lower back concerns from previous training..."></textarea>
+            </div>
+
+            <div class="form-submit">
+                <button type="submit">Submit Booking Request <i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </form>
+    </div>
+    </div>
+
+    <div id="successMessage" class="success-message">
+        <h3><i class="fa-solid fa-check-circle"></i> Request Received!</h3>
+        <p>Thank you! Our team has received your booking request. We will contact you within 24 hours to confirm your session and answer any questions.</p>
+        <button onclick="resetForm()">Make Another Booking</button>
+    </div>
+</section>
+
+
+<section class="close">
+    <div data-aos="fade-right" data-aos-duration="1000">
+    <div class="close-content">
+        <h2>Ready to transform?</h2>
+        <p>Join hundreds of members who chose DAN-X FITNESS to build stronger bodies and sharper minds. Your journey starts with one conversation.</p>
+        <a href="#consultation" class="close-btn">Book Your Free Consultation</a>
+    </div>
+    </div>
+</section>
+
+<section class="footer">
+    <div class="footer-grid">
+        <div class="footer-col footer-brand">
+            <h3>DAN-X-FITNESS</h3>
+            <p>Helping members build stronger bodies and sharper minds through expert coaching and real community.</p>
+            <div class="footer-contact">
+                <div class="footer-contact-row"><i class="fa-solid fa-location-dot"></i><span>12 Adeola Street,<br>Lagos, Nigeria</span></div>
+                <div class="footer-contact-row"><i class="fa-solid fa-phone"></i><span>+234 800 123 4567</span></div>
+                <div class="footer-contact-row"><i class="fa-solid fa-envelope"></i><span>hello@danxfitness.com</span></div>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="footer-social-icon" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Quick Links</p>
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="service.html" class="footer-link">Services</a>
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="contact.html" class="footer-link">Contact Us</a>
+            <a href="login.html" class="footer-link">Login</a>
+            <a href="book.html" class="footer-link">Book a Session</a>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Opening Hours</p>
+            <div class="footer-hours-row"><b>Monday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Tuesday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Wednesday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Thursday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Friday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Saturday</b><span>8am - 10pm</span></div>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Newsletter</p>
+            <p class="footer-newsletter-text">Training tips and new class drops, straight to your inbox.</p>
+            <form class="footer-newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 DAN-X Fitness. All rights reserved.</p>
+        <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+  if(window.innerWidth <= 768){
+    document.querySelectorAll('[data-aos]').forEach(el =>{
+      const aos = el.getAttribute('data-aos');
+
+      if (aos === 'fade-right'){
+        el.setAttribute('data-aos', 'fade-down');
+      }
+
+      if (aos === 'fade-left'){
+        el.setAttribute('data-aos', 'fade-up');
+      }
+    })
+  }
+
+</script>
+
+<script>
+  AOS.init({once: true, easing: 'ease-out-cubic' });
+</script>
+
+<script>
+
+  const menuToggle = document.getElementById('menu-toggle');
+  const mainNav = document.getElementById ('main-nav');
+
+  menuToggle.addEventListener('click', function(){
+    mainNav.classList.toggle('active');
+    if(mainNav.classList.contains('active')){
+      menuToggle.classList.replace('fa-bars', 'fa-xmark');
+    }else{
+      menuToggle.classList.replace('fa-xmark', 'fa-bars');
+    }
+  })
+
+
+
+  function selectPlan(planName) {
+    document.getElementById('bookingType').value = planName;
+    document.getElementById('consultation').scrollIntoView({ behavior: 'smooth' });
+}
+
+function selectService(serviceName) {
+    document.getElementById('bookingType').value = serviceName;
+    document.getElementById('consultation').scrollIntoView({ behavior: 'smooth' });
+}
+
+
+    const bookingForm = document.getElementById('bookingForm');
+    const successMessage = document.getElementById('successMessage');  
+
+    bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const bookingType = document.getElementById('bookingType').value;
+        const preferredDate = document.getElementById('preferredDate').value;
+        const preferredTime = document.getElementById('preferredTime').value;
+
+        if (!fullName || !email || !phone || !bookingType || !preferredDate || !preferredTime) {
+            alert('Please fill in all required fields.');
+        }else{
+        bookingForm.style.display = 'none';
+        successMessage.style.display = 'block';
+        }
+
+    });
+
+    function resetForm() {
+        bookingForm.reset();
+        bookingForm.style.display = 'block';
+        successMessage.style.display = 'none';
+    }
+
+</script>
+
+
+
+</body>
+</html>

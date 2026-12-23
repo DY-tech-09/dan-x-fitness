@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<title>Dashboard | DAN-X FITNESS</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="image/logo.png">
+        <h3>DAN-X<span>FITNESS</span></h3>
+    </div>
+
+    <nav id="main-nav">
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <div class="nav-hidden">
+                <li><a href="book.html">Book</a></li>
+                <li><button onclick="logout()">Logout</button></li>
+                </div>
+            </ul>
+        </nav>
+        <i class="fa-solid fa-bars menu-icon" id="menu-toggle"></i>
+
+    <div class="header-right">
+        <a href="book.html" class="right-1"><button>Book</button></a>
+        <div class="user-avatar" onclick="logout()"><button>Logout</button></div>  
+    </div>
+</header>
+
+<div class="dashboard-container">
+
+    <div class="dashboard-header">
+        <div>
+            <div class="welcome-badge">ELITE MEMBER</div>
+            <h1>Welcome back, Adeoye!</h1>
+            <p>Here's what's happening with your training this week.</p>
+        </div>
+        <div class="new-session">
+            <a href="book.html" class="btn-primary" style="padding: 12px 28px; font-size: 14px;">Book New Session</a>
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-value">47</div>
+            <div class="stat-label">Workouts Completed</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Current Streak (Days)</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">4.9</div>
+            <div class="stat-label">Average Session Rating</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">18</div>
+            <div class="stat-label">Personal Records</div>
+        </div>
+    </div>
+
+    <div class="main-grid">
+
+        <div class="upcoming-section">
+            <div class="section-header">
+                <h2>Upcoming Sessions</h2>
+                <a href="book.html">Book more →</a>
+            </div>
+
+            <div id="sessions-list">
+               
+            </div>
+        </div>
+
+    
+        <div>
+
+            <div class="membership-card">
+                <h3>Your Membership</h3>
+                <div class="membership-status">ELITE • ACTIVE</div>
+                
+                <div class="membership-details">
+                    <p><strong>Plan:</strong> Elite Membership</p>
+                    <p><strong>Renewal Date:</strong> July 22, 2026</p>
+                    <p><strong>Monthly Fee:</strong> ₦50,000</p>
+                    <p><strong>Next Payment:</strong> July 22, 2026</p>
+                </div>
+
+                <button class="cancel-membership-btn" onclick="showCancelModal()">
+                    Cancel Membership
+                </button>
+            </div>
+
+            <div class="quick-actions">
+                <h3>Quick Actions</h3>
+                
+                <a href="book.html" class="action-btn">
+                    <i class="fa-solid fa-calendar-plus"></i>
+                    <span>Book New Session</span>
+                </a>
+                
+                <a href="#" class="action-btn">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Message My Coach</span>
+                </a>
+                
+                <a href="#" class="action-btn">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>View Progress Report</span>
+                </a>
+                
+                <a href="#" class="action-btn">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>View Nutrition Plan</span>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div id="toast" class="toast">
+    <i class="fa-solid fa-check-circle" style="color:#89be03"></i>
+    <span id="toast-text">Session cancelled successfully.</span>
+</div>
+
+
+<div id="cancelModal" class="modal">
+    <div class="modal-content">
+        <h2>Cancel Membership?</h2>
+        <p>We're sorry to see you go. Cancelling your Elite membership will take effect at the end of your current billing cycle (July 22, 2026). You can reactivate anytime before then.</p>
+        
+        <div class="modal-buttons">
+            <button class="modal-btn secondary" onclick="hideCancelModal()">Keep Membership</button>
+            <button class="modal-btn danger" onclick="cancelMembership()">Yes, Cancel Membership</button>
+        </div>
+    </div>
+</div>
+
+
+<section class="footer">
+    <div class="footer-grid">
+        <div class="footer-col footer-brand">
+            <h3>DAN-X-FITNESS</h3>
+            <p>Helping members build stronger bodies and sharper minds through expert coaching and real community.</p>
+            <div class="footer-contact">
+                <div class="footer-contact-row"><i class="fa-solid fa-location-dot"></i><span>12 Adeola Street,<br>Lagos, Nigeria</span></div>
+                <div class="footer-contact-row"><i class="fa-solid fa-phone"></i><span>+234 800 123 4567</span></div>
+                <div class="footer-contact-row"><i class="fa-solid fa-envelope"></i><span>hello@danxfitness.com</span></div>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="footer-social-icon" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Quick Links</p>
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="service.html" class="footer-link">Services</a>
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="contact.html" class="footer-link">Contact Us</a>
+            <a href="login.html" class="footer-link">Login</a>
+            <a href="book.html" class="footer-link">Book a Session</a>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Opening Hours</p>
+            <div class="footer-hours-row"><b>Monday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Tuesday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Wednesday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Thursday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Friday</b><span>6am - 10pm</span></div>
+            <div class="footer-hours-row"><b>Saturday</b><span>8am - 10pm</span></div>
+        </div>
+
+        <div class="footer-col">
+            <p class="footer-heading">Newsletter</p>
+            <p class="footer-newsletter-text">Training tips and new class drops, straight to your inbox.</p>
+            <form class="footer-newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 DAN-X Fitness. All rights reserved.</p>
+        <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</section>
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+  if(window.innerWidth <= 768){
+    document.querySelectorAll('[data-aos]').forEach(el =>{
+      const aos = el.getAttribute('data-aos');
+
+      if (aos === 'fade-right'){
+        el.setAttribute('data-aos', 'fade-down');
+      }
+
+      if (aos === 'fade-left'){
+        el.setAttribute('data-aos', 'fade-up');
+      }
+    })
+  }
+
+</script>
+
+<script>
+  AOS.init({once: true, easing: 'ease-out-cubic' });
+</script>
+
+<script>
+
+  const menuToggle = document.getElementById('menu-toggle');
+  const mainNav = document.getElementById ('main-nav');
+
+  menuToggle.addEventListener('click', function(){
+    mainNav.classList.toggle('active');
+    if(mainNav.classList.contains('active')){
+      menuToggle.classList.replace('fa-bars', 'fa-xmark');
+    }else{
+      menuToggle.classList.replace('fa-xmark', 'fa-bars');
+    }
+  })
+
+   
+    let sessions = [
+        {
+            id: 1,
+            title: "Personal Training - Strength Focus",
+            coach: "Olatunji David",
+            date: "June 24, 2026",
+            time: "07:00 - 08:00",
+            type: "1-on-1"
+        },
+        {
+            id: 2,
+            title: "Elite Group HIIT Class",
+            coach: "Chukwudi Okafor",
+            date: "June 26, 2026",
+            time: "18:30 - 19:15",
+            type: "Group"
+        },
+        {
+            id: 3,
+            title: "Nutrition Check-in",
+            coach: "Funke Adeyemi",
+            date: "June 28, 2026",
+            time: "10:00 - 10:30",
+            type: "Consultation"
+        }
+    ];
+
+    function renderSessions() {
+        const container = document.getElementById('sessions-list');
+        container.innerHTML = '';
+
+        sessions.forEach(session => {
+            const card = document.createElement('div');
+            card.className = 'session-card';
+            card.innerHTML = `
+                <div class="session-info">
+                    <h4>${session.title}</h4>
+                    <p>with ${session.coach} • ${session.type}</p>
+                </div>
+                <div class="session-meta">
+                    <div class="date">${session.date}</div>
+                    <div class="time">${session.time}</div>
+                </div>
+                <button class="cancel-btn" onclick="cancelSession(${session.id}, this)">Cancel</button>
+            `;
+            container.appendChild(card);
+        });
+    }
+
+
+    function showToast(message) {
+        const toast = document.getElementById('toast');
+        const text = document.getElementById('toast-text');
+        text.textContent = message;
+        
+        toast.classList.add('show');
+        
+        setTimeout(() => {
+            toast.classList.remove('show');
+        }, 2800);
+    }
+
+
+    function showCancelModal() {
+        document.getElementById('cancelModal').style.display = 'flex';
+    }
+
+    function hideCancelModal() {
+        document.getElementById('cancelModal').style.display = 'none';
+    }
+
+    function cancelMembership() {
+        hideCancelModal();
+        
+
+        setTimeout(() => {
+            showToast('Membership cancellation request submitted. You will receive confirmation via email.');
+            
+
+            const statusBadge = document.querySelector('.membership-status');
+            if (statusBadge) {
+                statusBadge.textContent = 'CANCELLING • JUL 22';
+                statusBadge.style.background = 'rgba(255, 107, 107, 0.15)';
+                statusBadge.style.color = '#ff6b6b';
+            }
+            
+            const cancelBtn = document.querySelector('.cancel-membership-btn');
+            if (cancelBtn) {
+                cancelBtn.textContent = 'Cancellation Pending';
+                cancelBtn.disabled = true;
+                cancelBtn.style.opacity = '0.6';
+            }
+        }, 600);
+    }
+
+    function logout() {
+        if (confirm('Log out of your account?')) {
+            window.location.href = 'login.html';
+        }
+    }
+
+  
+    function initDashboard() {
+        renderSessions();
+    }
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            const modal = document.getElementById('cancelModal');
+            if (modal.style.display === 'flex') {
+                hideCancelModal();
+            }
+        }
+    });
+
+    window.onload = initDashboard;
+</script>
+
+</body>
+</html>

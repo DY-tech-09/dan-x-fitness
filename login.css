@@ -1,0 +1,586 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    box-sizing: border-box;
+    padding: 0;
+    width: 100%;
+    background-color: #000;
+}
+
+header{
+    background-color: #000;
+    padding: 10px 70px 10px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 99;
+    top: 0;
+    box-shadow: 0 0.0002px 6px 0.00002px #222;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    height: 50px;
+}
+
+.logo h3{
+    font-family: "Montserrat", sans-serif;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 20px;
+    text-align: center;
+    color: #89be03;
+}
+
+.nav-hidden{
+    display: none;
+}
+
+.menu-icon{
+    display: none;
+}
+
+.logo span{
+    display: block;
+}
+
+nav ul{
+    list-style-type: none;
+    display: inline;
+    font-family: 'poppins', sans-serif;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+     color: #fff;
+     font-size: 18px;
+     margin-left: 20px;
+     margin-right: 20px;
+}
+
+nav ul li a.active{
+    color: #89be03;
+}
+
+nav ul li a:hover{
+    color: #89be03;
+}
+
+.header-right{
+    font-family: 'poppins', sans-serif;
+}
+
+.header-right button{
+    width: 120px;
+    color: #fff;
+    background-color:#89be03;
+    border: 1px solid transparent;
+    font-size: 18px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.header-right button a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.header-right button:hover{
+    background-color: transparent;
+    border: 1px solid #89be03;
+}
+
+.header-right button.active{
+    background-color: transparent;
+    border: 1px solid #89be03;
+}
+
+.login-section{
+    position: relative;
+    background-color: #000;
+    min-height: 100vh;
+    padding: 80px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
+ 
+.login-card{
+    width: 100%;
+    max-width: 900px;
+    background-color: #111;
+    border: 1px solid #1e1e1e;
+    border-radius: 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+ 
+.login-illustration{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    border-right: 1px solid #1e1e1e;
+    background-color: #111;
+}
+ 
+.login-illustration svg{
+    width: 100%;
+    max-width: 260px;
+}
+ 
+.login-form-wrap{
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.login-form-wrap h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 32px;
+}
+ 
+.login-field{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background-color: #1a1a1a;
+    border: 1px solid #262626;
+    border-radius: 30px;
+    padding: 14px 22px;
+    margin-bottom: 18px;
+    transition: border-color 0.2s ease;
+}
+ 
+.login-field:focus-within{
+    border-color: #89be03;
+}
+ 
+.login-field i{
+    color: #89be03;
+    font-size: 14px;
+    width: 16px;
+    text-align: center;
+}
+ 
+.login-field input{
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+}
+ 
+.login-field input::placeholder{
+    color: rgba(255,255,255,0.35);
+}
+ 
+.login-error{
+    color: #ff6b6b;
+    font-size: 13px;
+    margin-bottom: 14px;
+    min-height: 16px;
+}
+ 
+.login-btn{
+    width: 100%;
+    background-color: #89be03;
+    color: #000;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    padding: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+ 
+.login-btn:hover{
+    background-color: transparent;
+    color: #89be03;
+    border-color: #89be03;
+}
+ 
+.login-forgot{
+    display: block;
+    text-align: center;
+    color: rgba(255,255,255,0.45);
+    font-size: 13px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: color 0.2s ease;
+}
+ 
+.login-forgot:hover{
+    color: #89be03;
+}
+ 
+.login-create{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #89be03;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 30px;
+    transition: gap 0.2s ease;
+}
+ 
+.login-create:hover{
+    gap: 12px;
+}
+
+.footer {
+    background-color: #000;
+    border-top: 1px solid #1a1a1a;
+    padding: 60px 70px 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 30px;
+}
+
+.footer-col h3 {
+    font-family: "Montserrat", sans-serif;
+    color: #89be03;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.footer-brand p {
+    color: rgba(255,255,255,0.4);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    width: 290px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-social-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: rgba(137,190,3,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #89be03;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background-color 0.25s ease, transform 0.25s ease, color 0.25s ease;
+}
+
+.footer-social-icon:hover {
+    background-color: #89be03;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+.footer-contact{
+    margin-bottom: 20px;
+}
+
+.footer-contact-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 15px;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 13px;
+    line-height: 1.5;
+}
+
+.footer-contact-row i {
+    color: #89be03;
+    font-size: 15px;
+    margin-top: 2px;
+    width: 14px;
+}
+
+.footer-heading {
+    font-family: "Montserrat", sans-serif;
+    color: #89be03;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.footer-link {
+    display: block;
+    color: rgba(255,255,255,0.55);
+    font-size: 15px;
+    text-decoration: none;
+    margin-bottom: 11px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #89be03;
+    transform: translateX(4px);
+}
+
+.footer-hours-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 15px;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 11px;
+}
+
+.footer-newsletter-text {
+    color: rgba(255,255,255,0.4);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+    width: 320px;
+}
+
+.footer-newsletter-form{
+    width: 320px;
+}
+
+.footer-newsletter-form input {
+    background-color: #000;
+    border: 1px solid #222;
+    border-radius: 30px;
+    padding: 11px 16px;
+    color: #fff;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-newsletter-form input:focus {
+    border-color: #89be03;
+}
+
+.footer-newsletter-form button {
+    background-color: #89be03;
+    color: #000;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    padding: 11px 0;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.footer-newsletter-form button:hover {
+    background-color: transparent;
+    color: #89be03;
+    border-color: #89be03;
+}
+
+.footer-bottom {
+    border-top: 1px solid #1a1a1a;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: rgba(255,255,255,0.3);
+    font-size: 12px;
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-bottom-links a {
+    color: rgba(255,255,255,0.3);
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-bottom-links a:hover {
+    color: #89be03;
+}
+
+
+@media (max-width: 768px) {
+
+    nav.active{
+        display:  block !important;
+        background-color: #000;
+    }
+
+    nav a.active{
+        display: block;
+        background-color: rgba(137, 190, 3, 0.15);
+    }
+
+    .menu-icon{
+        display: flex;
+        color: #89be03;
+    }
+
+  header {
+    padding: 15px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+ 
+  .logo h3 {
+    font-size: 16px;
+  }
+ 
+  .logo img {
+    height: 38px;
+  }
+ 
+  nav {
+    display: none;
+    order: 3;
+    width: 100%;
+  }
+ 
+  nav ul {
+    display: block;
+    width: 100%;
+  }
+ 
+  nav ul li a {
+    font-size: 15px;
+    display: block;
+    text-align: center;
+    margin-bottom: 3px;
+  }
+ 
+  .nav-hidden{
+    display: block;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .login-section{
+    padding: 20px 20px;
+  }
+
+  .login-card{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .login-illustration{
+    border-bottom: 1px solid #1e1e1e;
+    padding: 12px 20px;
+  }
+
+  .login-form-wrap{
+    padding: 15px 20px;
+  }
+
+   .footer {
+    padding: 50px 20px 0;
+  }
+ 
+  .footer-grid {
+    flex-direction: column;
+    gap: 36px;
+  }
+ 
+  .footer-brand p {
+    font-size: 15px;
+    width: 100%;
+  }
+ 
+  .footer-newsletter-text {
+    font-size: 15px;
+    width: 100%;
+  }
+ 
+  .footer-newsletter-form {
+    width: 100%;
+  }
+ 
+  .footer-newsletter-form input,
+  .footer-newsletter-form button {
+    font-size: 15px;
+  }
+ 
+  .footer-contact-row {
+    font-size: 15px;
+  }
+ 
+  .footer-link {
+    font-size: 15px;
+  }
+ 
+  .footer-hours-row {
+    font-size: 15px;
+  }
+ 
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+ 
+  .footer-bottom p {
+    font-size: 13px;
+  }
+ 
+  .footer-bottom-links a {
+    font-size: 13px;
+  }
+
+}

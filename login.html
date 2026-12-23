@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<title>DAN-X-FITNESS</title>
+
+<link rel="stylesheet" href="login.css">
+
+</head>
+<body>
+
+<header>
+
+        <div class="logo">
+            <img src="image/logo.png">
+           <h3>DAN-X<span>FITNESS</span></h3>
+        </div>
+
+        <nav id="main-nav">
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <div class="nav-hidden">
+                <li><a href="book.html">Book</a></li>
+                <li><a href="login.html" class="active">Login</a></li>
+                </div>
+            </ul>
+        </nav>
+        <i class="fa-solid fa-bars menu-icon" id="menu-toggle"></i>
+
+       <div class="header-right">
+            <a href="book.html"><button>Book</button></a>
+            <a href="login.html"><button class="active">Login</button></a>
+        </div>
+        
+</header>
+
+
+<section class="login-section">
+ 
+  <div data-aos="fade-down" data-aos-duration="1000">
+  <div class="login-card">
+ 
+    <div class="login-illustration">
+      <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="160" cy="160" r="140" fill="#141414"/>
+ 
+        <rect x="42" y="44" width="14" height="14" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+        <circle cx="26" cy="158" r="7" fill="none" stroke="#89be03" stroke-width="2"/>
+        <polygon points="28,246 45,246 36.5,260" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+        <polygon points="234,150 250,159 234,168" fill="#89be03"/>
+        <circle cx="268" cy="232" r="6" fill="none" stroke="#89be03" stroke-width="2"/>
+ 
+        <rect x="92" y="92" width="136" height="96" rx="10" fill="#1c1c1c" stroke="#89be03" stroke-width="2.5"/>
+        <circle cx="160" cy="124" r="16" fill="none" stroke="#89be03" stroke-width="2.5"/>
+        <path d="M133 168 a27 22 0 0 1 54 0" fill="none" stroke="#89be03" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M76 192 h208 l14 24 h-236 z" fill="#161616" stroke="#2a2a2a" stroke-width="1.5"/>
+      </svg>
+    </div>
+ 
+    <div class="login-form-wrap">
+ 
+      <h2>Member Login</h2>
+ 
+      <form class="login-form" id="loginForm" novalidate>
+ 
+        <div class="login-field">
+          <i class="fa-solid fa-envelope"></i>
+          <input type="email" id="loginEmail" placeholder="Email" required>
+        </div>
+ 
+        <div class="login-field">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" id="loginPassword" placeholder="Password" required minlength="6">
+        </div>
+
+        <p class="login-error" id="loginError"></p>
+ 
+        <button type="submit" class="login-btn">Login</button>
+ 
+      </form>
+ 
+      <a href="#" class="login-forgot">Forgot Username / Password?</a>
+ 
+      <a href="register.html" class="login-create">Create your Account <i class="fa-solid fa-arrow-right"></i></a>
+ 
+    </div>
+ 
+  </div>
+  </div>
+ 
+</section>
+
+
+<section class="footer">
+
+  <div class="footer-grid">
+
+    <div class="footer-col footer-brand">
+      <h3>DAN-X-FITNESS</h3>
+      <p>Helping members build stronger bodies and sharper minds through expert coaching and real community.</p>
+       <div class="footer-contact">
+      <div class="footer-contact-row"><i class="fa-solid fa-location-dot"></i><span>12 Adeola Street,<br>Lagos, Nigeria</span></div>
+      <div class="footer-contact-row"><i class="fa-solid fa-phone"></i><span>+234 800 123 4567</span></div>
+      <div class="footer-contact-row"><i class="fa-solid fa-envelope"></i><span>danxfitness@gmail.com</span></div>
+      </div>
+      <div class="footer-social">
+        <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="footer-social-icon" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+     
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Quick Links</p>
+      <a href="index.html" class="footer-link">Home</a>
+      <a href="service.html" class="footer-link">Services</a>
+      <a href="about.html" class="footer-link">About Us</a>
+      <a href="contact.html" class="footer-link">Contact Us</a>
+      <a href="login.html" class="footer-link">Login</a>
+      <a href="book.html" class="footer-link">Book a Session</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Opening Hours</p>
+      <div class="footer-hours-row"><b>Monday</b><span>6am - 10pm</span></div>
+      <div class="footer-hours-row"><b>Tuesday</b><span>6am - 10pm</span></div>
+      <div class="footer-hours-row"><b>Wednesday</b><span>6am - 10pm</span></div>
+      <div class="footer-hours-row"><b>Thursday</b><span>6am - 10pm</span></div>
+      <div class="footer-hours-row"><b>Friday</b><span>6am - 10pm</span></div>
+      <div class="footer-hours-row"><b>Saturday</b><span>8am - 10pm</span></div>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-heading">Newsletter</p>
+      <p class="footer-newsletter-text">Training tips and new class drops, straight to your inbox.</p>
+      <form class="footer-newsletter-form">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 DAN-X Fitness. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+
+</section>
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+  if(window.innerWidth <= 768){
+    document.querySelectorAll('[data-aos]').forEach(el =>{
+      const aos = el.getAttribute('data-aos');
+
+      if (aos === 'fade-right'){
+        el.setAttribute('data-aos', 'fade-down');
+      }
+
+      if (aos === 'fade-left'){
+        el.setAttribute('data-aos', 'fade-up');
+      }
+    })
+  }
+
+</script>
+
+<script>
+  AOS.init({once: true, easing: 'ease-out-cubic' });
+</script>
+
+
+<script>
+
+  const menuToggle = document.getElementById('menu-toggle');
+  const mainNav = document.getElementById ('main-nav');
+
+  menuToggle.addEventListener('click', function(){
+    mainNav.classList.toggle('active');
+    if(mainNav.classList.contains('active')){
+      menuToggle.classList.replace('fa-bars', 'fa-xmark');
+    }else{
+      menuToggle.classList.replace('fa-xmark', 'fa-bars');
+    }
+  })
+
+
+
+  const loginForm = document.getElementById('loginForm');
+  const loginEmail = document.getElementById('loginEmail');
+  const loginPassword = document.getElementById('loginPassword');
+  const loginError = document.getElementById('loginError');
+ 
+  const ALLOWED_EMAIL = 'adeoyedaniel84@gmail.com';
+  const ALLOWED_PASSWORD = '1234567';
+ 
+  loginForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    loginError.textContent = '';
+ 
+    const emailValid = loginEmail.checkValidity();
+    const passwordValid = loginPassword.checkValidity();
+ 
+    if (!emailValid) {
+      loginError.textContent = 'Please enter a valid email address.';
+      loginEmail.focus();
+      return;
+    }
+ 
+    if (!passwordValid) {
+      loginError.textContent = 'Password must be at least 6 characters.';
+      loginPassword.focus();
+      return;
+    }
+ 
+    if (loginEmail.value.trim().toLowerCase() !== ALLOWED_EMAIL || loginPassword.value !== ALLOWED_PASSWORD) {
+      loginError.textContent = 'Incorrect email or password.';
+      loginPassword.focus();
+      return;
+    }
+ 
+    window.location.href = 'dashboard.html';
+  });
+</script>
+ 
+
+</body>
+
+</html>
